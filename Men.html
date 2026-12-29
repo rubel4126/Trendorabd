@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trendora BD - Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="logo">
+      <div class="logo-icon">
+        <img src="logo.png" alt="Trendora BD">
+      </div>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for products, brands and more...">
+      <button onclick="searchProducts()">🔍</button>
+    </div>
+
+    <div class="header-actions">
+      <span>👤 Login / Register</span>
+      <span>🛒 Cart <b id="cartCount">0</b></span>
+    </div>
+
+
+  </header>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="Men.html">Men</a>
+    <a href="Women.html">Women</a>
+    <a href="Saree.html">Saree</a>
+    <a href="Panjabi.html">Panjabi</a>
+    <a href="Watches.html">Watches</a>
+    <a href="Gadgets.html">Gadgets</a>
+    <a href="Beauty.html">Beauty</a>
+    <a href="Home_Living.html">Home & Living</a>
+    <a href="Contact.html">Contact</a>
+  </nav>
+  <!-- ================================
+     HERO
+================================ -->
+
+  <section class="men-hero">
+
+
+    <div class="hero-men">
+
+      <p> PREMIUM COLLECTION</p>
+
+      <h1>
+        MEN <br>
+        <span>COLLECTION</span>
+      </h1>
+
+      <span>
+        Redefine Your Style. Discover our exclusive
+        range of grooming essentials, fragrances
+        and accessories, crafted for the modern man.
+      </span>
+
+      <button onclick="scrollProducts()">
+        Shop Now →
+      </button>
+
+    </div>
+
+
+    <div class="men-image">
+
+      <img src="Photo/Men_Fashion/1.png" alt="Men Collection">
+
+    </div>
+
+  </section>
+  <!-- =====================================
+             CATEGORY SECTION
+        ====================================== -->
+
+  <section class="categories-men">
+
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/mens_shirt.jpg" alt="Men's Shirts"></div>
+      <p>Men's Shirts</p>
+    </div>
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/tshirt.jpg" alt="T-Shirt"></div>
+      <p>T-Shirts</p>
+    </div>
+
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/jacket.jpg" alt="jacket"></div>
+      <p>Jackets</p>
+    </div>
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/jeans.jpg" alt="Men's Jeans"></div>
+      <p>Jeans</p>
+    </div>
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/shoes.jpg" alt="Shoes"></div>
+      <p>Shoes</p>
+    </div>
+
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/watch.jpg" alt="Watches"></div>
+      <p>Watches</p>
+    </div>
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/sunglasses.jpg" alt="Sunglasses"></div>
+      <p>Sunglasses</p>
+    </div>
+
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/bag.jpg" alt="Bags"></div>
+      <p>Bags</p>
+    </div>
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/cap.jpg" alt="Caps"></div>
+      <p>Caps</p>
+    </div>
+    <div class="category">
+      <div class="category-img"><img src="Photo/Men_Fashion/Category/perfume.jpg" alt="Men's Perfume"></div>
+      <p>Perfume</p>
+    </div>
+  </section>
+
+
+  <!-- =====================================
+             OFFER BANNERS
+        ====================================== -->
+
+
+  <section class="promo-grid">
+
+    <div class="promo-men">
+      <img src="Photo/Men_Fashion/offer/watch.png" alt="watch">
+
+      <!-- Background Blur -->
+      <div class="blur-layer"></div>
+
+      <!-- Text Content -->
+      <div class="promo-content">
+        <small>MEN'S WATCHES</small>
+        <h3>UP TO</h3>
+        <b>50% OFF</b>
+        <button>Shop Now →</button>
+      </div>
+    </div>
+
+    <div class="promo-men">
+      <img src="Photo/Men_Fashion/offer/Shirt.png" alt="Shirt">
+
+      <!-- Background Blur -->
+      <div class="blur-layer"></div>
+
+      <!-- Text Content -->
+      <div class="promo-content">
+        <small>MEN'S FASHION</small>
+        <h3>TRENDY</h3>
+        <h5>COLLECTION</h5>
+        <button>Shop Now →</button>
+      </div>
+    </div>
+
+    <div class="promo-men">
+      <img src="Photo/Men_Fashion/offer/shose.png" alt="shose">
+
+      <!-- Background Blur -->
+      <div class="blur-layer"></div>
+
+      <!-- Text Content -->
+      <div class="promo-content">
+        <small>MEN'S SHOES</small>
+        <h3>UP TO</h3>
+        <b>40% OFF</b>
+        <button>Shop Now →</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== FEATURED PRODUCTS ===== -->
+  <section class="section" id="products">
+    <div class="section-title">
+      <div>Men's Fashion
+        <p>Latest trends for stylish you</p>
+      </div>
+      <a href="#">View All →</a>
+    </div>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <span class="discount">-15%</span>
+        <div class="product-image ">
+          <img src="Photo\Men_Fashion\1.jpg" alt="Japanese Style">
+        </div>
+        <h3>Style T-shirt </h3>
+        <p class="rating">⭐ 4.6 (98)</p>
+        <strong>৳ 1,699</strong> <del>৳ 1,999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <span class="discount">-20%</span>
+        <div class="product-image ">
+          <img src="Photo\watch\Stylish_Gift_Set\5.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Stylish Gift Set</h3>
+        <p class="rating">⭐ 4.5 (120)</p>
+        <strong>৳ 799</strong> <del>৳ 999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <span class="discount">-12%</span>
+        <div class="product-image ">
+          <img src="Photo\Panjabi\2.png" alt="Panjabi">
+        </div>
+        <h3>Panjabi</h3>
+        <p class="rating">⭐ 4.6 (72)</p>
+        <strong>৳ 1,199</strong> <del>৳ 1,359</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-18%</span>
+        <div class="product-image ">
+          <img src="Photo\watch\man_watch\1.png" alt="Analog Watch">
+        </div>
+        <h3>Analog Watch</h3>
+        <p class="rating">⭐ 4.8 (64)</p>
+        <strong>৳ 3,499</strong> <del>৳ 4,299</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <span class="discount">-10%</span>
+        <div class="product-image ">
+          <img src="Photo\Saree\1.png" alt="Traditional Saree">
+        </div>
+        <h3>Traditional Saree</h3>
+        <p class="rating">⭐ 4.7 (85)</p>
+        <strong>৳ 2,699</strong> <del>৳ 2,999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-25%</span>
+        <div class="product-image ">
+          <img src="Photo\Gadgets\Airpod\1.png" alt="Wireless Earbuds">
+        </div>
+        <h3>Wireless Earbuds</h3>
+        <p class="rating">⭐ 4.4 (110)</p>
+        <strong>৳ 1,499</strong> <del>৳ 1,999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+
+      <div class="product-card">
+        <span class="discount">-20%</span>
+        <div class="product-image ">
+          <img src="Photo\watch\Stylish_Gift_Set\4.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Stylish Gift Set</h3>
+        <p class="rating">⭐ 4.5 (120)</p>
+        <strong>৳ 799</strong> <del>৳ 999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-15%</span>
+        <div class="product-image ">
+          <img src="Photo\Men_Fashion\2.jpg" alt="Japanese Style">
+        </div>
+        <h3>Style T-shirt </h3>
+        <p class="rating">⭐ 4.6 (98)</p>
+        <strong>৳ 1,699</strong> <del>৳ 1,999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-10%</span>
+        <div class="product-image ">
+          <img src="Photo\Saree\2.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Traditional Saree</h3>
+        <p class="rating">⭐ 4.7 (85)</p>
+        <strong>৳ 2,699</strong> <del>৳ 2,999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-12%</span>
+        <div class="product-image ">
+          <img src="Photo\Panjabi\3.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Panjabi</h3>
+        <p class="rating">⭐ 4.6 (72)</p>
+        <strong>৳ 1,199</strong> <del>৳ 1,359</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-18%</span>
+        <div class="product-image ">
+          <img src="Photo\watch\man_watch\2.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Analog Watch</h3>
+        <p class="rating">⭐ 4.8 (64)</p>
+        <strong>৳ 3,499</strong> <del>৳ 4,299</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-25%</span>
+        <div class="product-image ">
+          <img src="Photo\Gadgets\Airpod\2.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Airpods</h3>
+        <p class="rating">⭐ 4.4 (110)</p>
+        <strong>৳ 1,499</strong> <del>৳ 1,999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+
+      <div class="product-card">
+        <span class="discount">-15%</span>
+        <div class="product-image ">
+          <img src="Photo\Men_Fashion\1.jpg" alt="Japanese Style">
+        </div>
+        <h3>Style T-shirt </h3>
+        <p class="rating">⭐ 4.6 (98)</p>
+        <strong>৳ 1,699</strong> <del>৳ 1,999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-20%</span>
+        <div class="product-image ">
+          <img src="Photo\watch\Stylish_Gift_Set\5.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Stylish Gift Set</h3>
+        <p class="rating">⭐ 4.5 (120)</p>
+        <strong>৳ 799</strong> <del>৳ 999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-10%</span>
+        <div class="product-image ">
+          <img src="Photo\Saree\1.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Traditional Saree</h3>
+        <p class="rating">⭐ 4.7 (85)</p>
+        <strong>৳ 2,699</strong> <del>৳ 2,999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="discount">-25%</span>
+        <div class="product-image ">
+          <img src="Photo\Gadgets\Airpod\2.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Wireless Earbuds</h3>
+        <p class="rating">⭐ 4.4 (110)</p>
+        <strong>৳ 1,499</strong> <del>৳ 1,999</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image ">
+          <span class="discount">-18%</span>
+          <img src="Photo\Watch\man_watch\3.png" alt="Analog Watch">
+        </div>
+        <h3>Analog Watch</h3>
+        <p class="rating">⭐ 4.8 (64)</p>
+        <strong>৳ 3,499</strong> <del>৳ 4,299</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <span class="discount">-12%</span>
+        <div class="product-image ">
+          <img src="Photo\Panjabi\2.png" alt="Stylish Gift Set">
+        </div>
+        <h3>Panjabi</h3>
+        <p class="rating">⭐ 4.6 (72)</p>
+        <strong>৳ 1,199</strong> <del>৳ 1,359</del>
+        <button class="cart-btn" onclick="addToCart()">🛒 Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <img src="logo.png" alt="Trendora BD">
+      </div>
+      <h2>Trendora BD</h2>
+      <p>Style • Quality • You</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3><a href="Home.html">Home</a><a href="#">About Us</a><a href="#">Shop</a><a
+        href="Contact.html">Contact</a>
+    </div>
+    <div>
+      <h3>Customer Service</h3><a href="#">FAQs</a><a href="#">Shipping Info</a><a href="#">Return Policy</a><a
+        href="#">Terms & Conditions</a>
+    </div>
+    <div>
+      <h3>Follow Us</h3>
+      <p>Facebook • Instagram • YouTube</p>
+    </div>
+    <div>
+      <h3>Subscribe to Our Newsletter</h3>
+      <p>Get the latest updates and special offers.</p>
+      <div class="subscribe"><input placeholder="Your email address"><button>Subscribe</button></div>
+    </div>
+  </footer>
+
+  <div class="copyright">© 2026 Trendora BD. All Rights Reserved. <span>Made with ❤️ for a better shopping
+      experience.</span></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

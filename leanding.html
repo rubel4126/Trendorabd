@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trendora BD - Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="logo">
+      <div class="logo-icon">
+        <img src="logo.png" alt="Trendora BD">
+      </div>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for products, brands and more...">
+      <button onclick="searchProducts()">🔍</button>
+    </div>
+
+    <div class="header-actions">
+      <span>👤 Login / Register</span>
+      <span>🛒 Cart <b id="cartCount">0</b></span>
+    </div>
+
+
+  </header>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="Men.html">Men</a>
+    <a href="Women.html">Women</a>
+    <a href="Saree.html">Saree</a>
+    <a href="Panjabi.html">Panjabi</a>
+    <a href="Watches.html">Watches</a>
+    <a href="Gadgets.html">Gadgets</a>
+    <a href="Beauty.html">Beauty</a>
+    <a href="Home_Living.html">Home & Living</a>
+    <a href="Contact.html">Contact</a>
+  </nav>
+  <!-- ================================
+     HERO
+================================ -->
+ <main class="container">
+    <section class="gallery card">
+      <div class="main-photo"><img id="mainImage" src="images/kemei-product.jpg" alt="Kemei KM-6330 Hair Trimmer"></div>
+      <div class="thumbs">
+        <button class="thumb active" data-img="images/kemei-product.jpg"><img src="images/kemei-product.jpg"
+            alt="Product view"></button>
+        <button class="thumb" data-img="images/kemei-product.jpg"><img src="images/kemei-product.jpg"
+            alt="Product view"></button>
+        <button class="thumb" data-img="images/kemei-product.jpg"><img src="images/kemei-product.jpg"
+            alt="Product view"></button>
+        <button class="thumb" data-img="images/kemei-product.jpg"><img src="images/kemei-product.jpg"
+            alt="Product view"></button>
+      </div>
+    </section>
+    <section class="details">
+      <div class="availability card">
+        <div class="avail-title"><span class="dot"></span> Availability: <b>স্টকে আছে</b></div>
+        <a class="btn primary" href="#order">অর্ডার করুন ↓</a><a class="btn whatsapp" href="https://wa.me/8801341000099"
+          target="_blank">☏ 01341000099</a>
+      </div>
+      <div class="card description">
+        <div class="eyebrow">পণ্য বিবরণী</div>
+        <h1>✨ Kemei KM-6330 3 In 1 Hair Trimmer Grooming Kit ✨</h1>
+        <p>ঘরে বসেই করুন সহজ ও সুন্দর গ্রুমিং! Kemei KM-6330 3 In 1 Hair Trimmer Grooming Kit দিয়ে সহজেই চুল, দাড়ি ও
+          শরীরের লোম ট্রিম করুন। এটি আপনার দৈনন্দিন গ্রুমিংয়ের জন্য একটি কার্যকরী পছন্দ।</p>
+        <h2>📦 প্যাকেজে যা থাকছে</h2>
+        <ul class="checks">
+          <li>Kemei KM-6330 3 In 1 Grooming Trimmer</li>
+          <li>৩টি ইন্টারচেঞ্জেবল ট্রিমার হেড</li>
+          <li>চার্জার / পাওয়ার কেবল ও প্রয়োজনীয় এক্সেসরিজ</li>
+        </ul>
+        <div class="features"><span>✓ সহজ ব্যবহার</span><span>✓ ঘরে বসে গ্রুমিং</span><span>✓ কমপ্যাক্ট ডিজাইন</span>
+        </div>
+      </div>
+      <div class="card order-card" id="order">
+        <div class="eyebrow">🛍️ আপনার অর্ডার</div>
+        <div class="product-mini"><img src="images/kemei-product.jpg" alt="">
+          <div><b>KM-6330 3 In 1 Hair Trimmer Grooming Kit</b><small>প্যাকেজ সিলেক্ট করুন</small></div>
+        </div>
+        <div class="packages">
+          <label class="package selected"><input type="radio" name="pack" value="780" checked><span><b>১
+                পিস</b><small>একটি প্যাকেজ</small></span><strong>৳ 780</strong></label>
+          <label class="package"><input type="radio" name="pack" value="1460"><span><b>২ পিস</b><small>সাশ্রয়ী
+                প্যাকেজ</small></span><strong>৳ 1460</strong><em>৳100 ছাড়</em></label>
+          <label class="package"><input type="radio" name="pack" value="2140"><span><b>৩ পিস</b><small>সেরা
+                অফার</small></span><strong>৳ 2140</strong><em>৳200 ছাড়</em></label>
+        </div>
+        <div class="price-row"><span>পণ্যের মূল্য</span><b id="productPrice">৳ 780</b></div>
+        <div class="price-row"><span>ডেলিভারি চার্জ</span><b id="deliveryPrice">৳ 70</b></div>
+        <div class="total"><span>সর্বমোট</span><strong id="totalPrice">৳ 850</strong></div>
+        <form id="orderForm">
+          <div class="eyebrow customer-title">👤 ডেলিভারি তথ্য</div>
+          <label>আপনার নাম <sup>*</sup><input required name="customer" placeholder="আপনার পূর্ণ নাম লিখুন"></label>
+          <label>মোবাইল নম্বর <sup>*</sup><input required name="phone" type="tel" pattern="[0-9+\- ]{10,}"
+              placeholder="০১XXXXXXXXX"></label>
+          <label>সম্পূর্ণ ঠিকানা <sup>*</sup><textarea required name="address" rows="3"
+              placeholder="বাসা, রোড, এলাকা, জেলা লিখুন"></textarea></label>
+          <label>অতিরিক্ত নির্দেশনা (ঐচ্ছিক)<textarea name="note" rows="2"
+              placeholder="কোনো বিশেষ নির্দেশনা থাকলে লিখুন"></textarea></label>
+          <div class="eyebrow customer-title">🚚 অর্ডার নিশ্চিত করুন</div>
+          <div class="delivery-choice"><span>📍 ডেলিভারি এলাকা নির্বাচন করুন</span><select id="deliveryArea">
+              <option value="70">ঢাকার ভিতরে — ৳70</option>
+              <option value="120">ঢাকার বাইরে — ৳120</option>
+            </select></div>
+          <div class="payment">💳 ক্যাশ অন ডেলিভারি <small>পণ্য হাতে পেয়ে মূল্য পরিশোধ করুন</small></div>
+          <button class="btn primary submit" type="submit">🔒 অর্ডার নিশ্চিত করুন <span>➜</span></button>
+          <p class="safe">🛡️ নিরাপদ এবং নির্ভরযোগ্য শপিং</p>
+        </form>
+      </div>
+    </section>
+  </main>
+ 
+
+
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <img src="logo.png" alt="Trendora BD">
+      </div>
+      <h2>Trendora BD</h2>
+      <p>Style • Quality • You</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3><a href="Home.html">Home</a><a href="#">About Us</a><a href="#">Shop</a><a
+        href="Contact.html">Contact</a>
+    </div>
+    <div>
+      <h3>Customer Service</h3><a href="#">FAQs</a><a href="#">Shipping Info</a><a href="#">Return Policy</a><a
+        href="#">Terms & Conditions</a>
+    </div>
+    <div>
+      <h3>Follow Us</h3>
+      <p>Facebook • Instagram • YouTube</p>
+    </div>
+    <div>
+      <h3>Subscribe to Our Newsletter</h3>
+      <p>Get the latest updates and special offers.</p>
+      <div class="subscribe"><input placeholder="Your email address"><button>Subscribe</button></div>
+    </div>
+  </footer>
+
+  <div class="copyright">© 2026 Trendora BD. All Rights Reserved. <span>Made with ❤️ for a better shopping
+      experience.</span></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
